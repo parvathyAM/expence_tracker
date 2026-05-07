@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "542822513139",
+    "firebase_url": "https://expense-tracker-1323a-default-rtdb.firebaseio.com",
+    "project_id": "expense-tracker-1323a",
+    "storage_bucket": "expense-tracker-1323a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542822513139:android:5a31d80a8873357854fa86",
+        "android_client_info": {
+          "package_name": "com.expense_tracker123"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "542822513139-4chq3m4k7bd5dglu938bhmg6vcn5p5f2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYXVH1nmLWBgOQa4OxSLvgIOZXLdf6ics"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "542822513139-4chq3m4k7bd5dglu938bhmg6vcn5p5f2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "542822513139-s77g9v5lanile88i12akbnkekf7je7gd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.expensetracker-123"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
